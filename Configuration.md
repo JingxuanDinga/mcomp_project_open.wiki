@@ -64,6 +64,8 @@ yarn start
 ```
 # 3. ESAdaptor 
 PostgreSQL -> Elasticsearch
+
+
 Before running the code, remember to modify <user_name> and <password> in the local.ini and open PostgreSQL and Elasticsearch services.
 Run the code:
 ```
