@@ -60,7 +60,7 @@ bin/elasticsearch
 ```
 Run Kibana to develop and debug:
 ```
-yarn start
+yarn start --no-base-path
 ```
 # 3. ESAdaptor 
 PostgreSQL -> Elasticsearch
